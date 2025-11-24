@@ -1,0 +1,6 @@
+# Python 3.12
+fastapi[standard]
+transformers[torch]
+datasets
+torch
+pytest
